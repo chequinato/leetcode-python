@@ -23,7 +23,7 @@ _set e dicionário para buscar em O(1)_
 |---|---|---|---|---|
 | 1 | [two sum](arrays_and_hashing/two_sum.py) | F | `[x]` | 24/12/2026 |
 | 2 | [contains duplicate](arrays_and_hashing/contains_duplicate.py) | F | `[x]` | 24/12/2026 |
-| 3 | [valid anagram](arrays_and_hashing/valid_anagram.py) | F | `[~]` | |
+| 3 | [valid anagram](arrays_and_hashing/valid_anagram.py) | F | `[x]` | 24/12/2026 |
 | 4 | [group anagrams](arrays_and_hashing/group_anagrams.py) | M | `[ ]` | |
 | 5 | [top k frequent elements](arrays_and_hashing/top_k_frequent_elements.py) | M | `[ ]` | |
 | 6 | [encode and decode strings](arrays_and_hashing/encode_and_decode_strings.py) | M* | `[ ]` | |

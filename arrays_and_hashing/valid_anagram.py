@@ -1,45 +1,30 @@
-﻿from typing import Tuple
+class Solution:
+    def isAnagram(self, s: str, t: str) -> bool:
+        """
+        Counts the characters of each string and compares the counts.
 
+        Time Complexity:
+        O(n)
 
-def is_anagram(s: str, t: str) -> bool:
-    """
-    Checks whether two strings are valid anagrams.
+        Space Complexity:
+        O(k), where k is the number of distinct characters.
+        """
+        if len(s) != len(t):
+            return False
 
-    Uses hash maps to count the frequency of each character.
+        count_s: dict[str, int] = {}
+        count_t: dict[str, int] = {}
 
-    Args:
-    s (str): First string.
-    t (str): Second string.
+        for char in s:
+            if char in count_s:
+                count_s[char] += 1
+            else:
+                count_s[char] = 1
 
-    Returns:
-    bool: True if the strings are anagrams, otherwise False.
-    """
-    if len(s) != len(t):
-        return False
+        for char in t:
+            if char in count_t:
+                count_t[char] += 1
+            else:
+                count_t[char] = 1
 
-    count_s: dict[str, int] = {}
-    count_t: dict[str, int] = {}
-
-    for char in s:
-        if char in count_s:
-            count_s[char] += 1
-        else:
-            count_s[char] = 1
-
-    for char in t:
-        if char in count_t:
-            count_t[char] += 1
-        else:
-            count_t[char] = 1
-
-    return count_s == count_t
-
-
-if __name__ == "__main__":
-    # Example usage
-    s = "anagram"
-    t = "nagaram"
-
-    result = is_anagram(s, t)
-
-    print(f"Is anagram: {result}")
+        return count_s == count_t
