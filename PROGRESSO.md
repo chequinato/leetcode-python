@@ -8,11 +8,13 @@ Meta para 2027: **um exercício por dia**, por assunto, entendendo antes de escr
 2. Ver o código da solução mais simples que passa bem (só uma por exercício).
 3. Reproduzir o código, explicando o que cada parte faz.
 4. Testar e anotar a complexidade.
-5. Marcar aqui com a data.
+5. Marcar com a data e mover a linha para o fim de "Já feitos".
 
 No fim do dia, quando eu avisar, fazer um resumo curto dos exercícios feitos.
 
 Se travar por uns 15 minutos, ver a resposta, entender e refazer no dia seguinte.
+
+Resumos de cada dia: [24/12/2026](resumos/2026-12-24.md)
 
 Depois de terminar a lista, refazer do começo sem olhar a solução.
 
@@ -20,7 +22,9 @@ Legenda: F = fácil · M = médio · D = difícil · * = pago no LeetCode (tem v
 
 Marcação: `[ ]` falta · `[~]` feito, falta revisar · `[x]` feito e revisado
 
-## Já feitos (4)
+## Já feitos (5)
+
+Em ordem cronológica: o mais antigo em cima. Clique no nome para abrir a solução.
 
 | # | Exercício | Assunto | Nível | Status | Data |
 |---|---|---|---|---|---|
@@ -28,12 +32,12 @@ Marcação: `[ ]` falta · `[~]` feito, falta revisar · `[x]` feito e revisado
 | 2 | [contains duplicate](arrays_and_hashing/contains_duplicate.py) | Arrays e Hashing | F | `[x]` | 24/12/2026 |
 | 3 | [valid anagram](arrays_and_hashing/valid_anagram.py) | Arrays e Hashing | F | `[x]` | 24/12/2026 |
 | 4 | [group anagrams](arrays_and_hashing/group_anagrams.py) | Arrays e Hashing | M | `[x]` | 24/12/2026 |
+| 5 | [valid palindrome](two_pointers/valid_palindrome.py) | Two Pointers | F | `[x]` | 24/12/2026 |
 
-## Fáceis (20)
+## Fáceis (19)
 
 | # | Exercício | Assunto | Nível | Status | Data |
 |---|---|---|---|---|---|
-| 5 | [valid palindrome](two_pointers/valid_palindrome.py) | Two Pointers | F | `[x]` | 24/12/2026 |
 | 6 | [move zeroes](two_pointers/move_zeroes.py) | Two Pointers | F | `[ ]` |  |
 | 7 | [best time to buy and sell stock](sliding_window/best_time_to_buy_and_sell_stock.py) | Sliding Window | F | `[ ]` |  |
 | 8 | [valid parentheses](stack/valid_parentheses.py) | Pilha | F | `[ ]` |  |
