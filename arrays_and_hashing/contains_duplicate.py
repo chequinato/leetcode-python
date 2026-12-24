@@ -1,32 +1,20 @@
-﻿from typing import List
+class Solution:
+    def containsDuplicate(self, nums: list[int]) -> bool:
+        """
+        Uses a set to keep track of numbers already seen.
 
+        Time Complexity:
+        O(n)
 
-def contains_duplicate(nums: List[int]) -> bool:
-    """
-    Checks whether a list contains any duplicate values.
+        Space Complexity:
+        O(n)
+        """
+        numbers_seen = set()
 
-    Uses a set to keep track of numbers already seen.
+        for number in nums:
+            if number in numbers_seen:
+                return True
 
-    Args:
-    nums (List[int]): List of integers.
+            numbers_seen.add(number)
 
-    Returns:
-    bool: True if a duplicate is found, otherwise False.
-    """
-    numbers_seen = set()
-
-    for number in nums:
-        if number in numbers_seen:
-            return True
-
-        numbers_seen.add(number)
-
-    return False
-
-
-if __name__ == "__main__":
-    # Example usage
-    nums = [1, 2, 3, 1]
-    result = contains_duplicate(nums)
-
-    print(f"Contains duplicate: {result}")
+        return False

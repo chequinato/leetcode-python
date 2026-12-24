@@ -5,11 +5,10 @@ Meta para 2027: **um exercício por dia**, por assunto, entendendo antes de escr
 ## Como estudar cada um
 
 1. Ler o enunciado no LeetCode e explicar com minhas palavras.
-2. Pensar na solução mais simples (força bruta).
-3. Entender a ideia melhor e o porquê dela.
-4. Escrever eu mesmo, sem copiar.
-5. Testar com os exemplos e anotar a complexidade (tempo e espaço).
-6. Marcar aqui com a data.
+2. Entender a ideia da solução certa (só uma por exercício) e o porquê dela.
+3. Escrever eu mesmo, sem copiar.
+4. Testar com os exemplos e anotar a complexidade (tempo e espaço).
+5. Marcar aqui com a data.
 
 Depois de terminar a lista, refazer do começo sem olhar a solução.
 
@@ -23,7 +22,7 @@ _set e dicionário para buscar em O(1)_
 | # | Exercício | Nível | Status | Data |
 |---|---|---|---|---|
 | 1 | [two sum](arrays_and_hashing/two_sum.py) | F | `[x]` | 24/12/2026 |
-| 2 | [contains duplicate](arrays_and_hashing/contains_duplicate.py) | F | `[~]` | |
+| 2 | [contains duplicate](arrays_and_hashing/contains_duplicate.py) | F | `[x]` | 24/12/2026 |
 | 3 | [valid anagram](arrays_and_hashing/valid_anagram.py) | F | `[~]` | |
 | 4 | [group anagrams](arrays_and_hashing/group_anagrams.py) | M | `[ ]` | |
 | 5 | [top k frequent elements](arrays_and_hashing/top_k_frequent_elements.py) | M | `[ ]` | |
