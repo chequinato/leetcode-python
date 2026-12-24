@@ -22,7 +22,7 @@ Legenda: F = fácil · M = médio · D = difícil · * = pago no LeetCode (tem v
 
 Marcação: `[ ]` falta · `[~]` feito, falta revisar · `[x]` feito e revisado
 
-## Já feitos (5)
+## Já feitos (6)
 
 Em ordem cronológica: o mais antigo em cima. Clique no nome para abrir a solução.
 
@@ -33,36 +33,36 @@ Em ordem cronológica: o mais antigo em cima. Clique no nome para abrir a soluç
 | 3 | [valid anagram](arrays_and_hashing/valid_anagram.py) | Arrays e Hashing | F | `[x]` | 24/12/2026 |
 | 4 | [group anagrams](arrays_and_hashing/group_anagrams.py) | Arrays e Hashing | M | `[x]` | 24/12/2026 |
 | 5 | [valid palindrome](two_pointers/valid_palindrome.py) | Two Pointers | F | `[x]` | 24/12/2026 |
+| 6 | [top k frequent elements](arrays_and_hashing/top_k_frequent_elements.py) | Arrays e Hashing | M | `[x]` | 24/12/2026 |
 
 ## Fáceis (19)
 
 | # | Exercício | Assunto | Nível | Status | Data |
 |---|---|---|---|---|---|
-| 6 | [move zeroes](two_pointers/move_zeroes.py) | Two Pointers | F | `[ ]` |  |
-| 7 | [best time to buy and sell stock](sliding_window/best_time_to_buy_and_sell_stock.py) | Sliding Window | F | `[ ]` |  |
-| 8 | [valid parentheses](stack/valid_parentheses.py) | Pilha | F | `[ ]` |  |
-| 9 | [binary search](binary_search/binary_search.py) | Busca Binária | F | `[ ]` |  |
-| 10 | [reverse linked list](linked_list/reverse_linked_list.py) | Lista Ligada | F | `[ ]` |  |
-| 11 | [merge two sorted lists](linked_list/merge_two_sorted_lists.py) | Lista Ligada | F | `[ ]` |  |
-| 12 | [linked list cycle](linked_list/linked_list_cycle.py) | Lista Ligada | F | `[ ]` |  |
-| 13 | [invert binary tree](trees/invert_binary_tree.py) | Árvores | F | `[ ]` |  |
-| 14 | [maximum depth of binary tree](trees/maximum_depth_of_binary_tree.py) | Árvores | F | `[ ]` |  |
-| 15 | [same tree](trees/same_tree.py) | Árvores | F | `[ ]` |  |
-| 16 | [subtree of another tree](trees/subtree_of_another_tree.py) | Árvores | F | `[ ]` |  |
-| 17 | [last stone weight](heap_priority_queue/last_stone_weight.py) | Heap | F | `[ ]` |  |
-| 18 | [climbing stairs](dynamic_programming_1d/climbing_stairs.py) | Programação Dinâmica 1D | F | `[ ]` |  |
-| 19 | [meeting rooms](intervals/meeting_rooms.py) | Intervalos | F* | `[ ]` |  |
-| 20 | [number of 1 bits](bit_manipulation/number_of_1_bits.py) | Manipulação de Bits | F | `[ ]` |  |
-| 21 | [single number](bit_manipulation/single_number.py) | Manipulação de Bits | F | `[ ]` |  |
-| 22 | [counting bits](bit_manipulation/counting_bits.py) | Manipulação de Bits | F | `[ ]` |  |
-| 23 | [missing number](bit_manipulation/missing_number.py) | Manipulação de Bits | F | `[ ]` |  |
-| 24 | [reverse bits](bit_manipulation/reverse_bits.py) | Manipulação de Bits | F | `[ ]` |  |
+| 7 | [move zeroes](two_pointers/move_zeroes.py) | Two Pointers | F | `[ ]` |  |
+| 8 | [best time to buy and sell stock](sliding_window/best_time_to_buy_and_sell_stock.py) | Sliding Window | F | `[ ]` |  |
+| 9 | [valid parentheses](stack/valid_parentheses.py) | Pilha | F | `[ ]` |  |
+| 10 | [binary search](binary_search/binary_search.py) | Busca Binária | F | `[ ]` |  |
+| 11 | [reverse linked list](linked_list/reverse_linked_list.py) | Lista Ligada | F | `[ ]` |  |
+| 12 | [merge two sorted lists](linked_list/merge_two_sorted_lists.py) | Lista Ligada | F | `[ ]` |  |
+| 13 | [linked list cycle](linked_list/linked_list_cycle.py) | Lista Ligada | F | `[ ]` |  |
+| 14 | [invert binary tree](trees/invert_binary_tree.py) | Árvores | F | `[ ]` |  |
+| 15 | [maximum depth of binary tree](trees/maximum_depth_of_binary_tree.py) | Árvores | F | `[ ]` |  |
+| 16 | [same tree](trees/same_tree.py) | Árvores | F | `[ ]` |  |
+| 17 | [subtree of another tree](trees/subtree_of_another_tree.py) | Árvores | F | `[ ]` |  |
+| 18 | [last stone weight](heap_priority_queue/last_stone_weight.py) | Heap | F | `[ ]` |  |
+| 19 | [climbing stairs](dynamic_programming_1d/climbing_stairs.py) | Programação Dinâmica 1D | F | `[ ]` |  |
+| 20 | [meeting rooms](intervals/meeting_rooms.py) | Intervalos | F* | `[ ]` |  |
+| 21 | [number of 1 bits](bit_manipulation/number_of_1_bits.py) | Manipulação de Bits | F | `[ ]` |  |
+| 22 | [single number](bit_manipulation/single_number.py) | Manipulação de Bits | F | `[ ]` |  |
+| 23 | [counting bits](bit_manipulation/counting_bits.py) | Manipulação de Bits | F | `[ ]` |  |
+| 24 | [missing number](bit_manipulation/missing_number.py) | Manipulação de Bits | F | `[ ]` |  |
+| 25 | [reverse bits](bit_manipulation/reverse_bits.py) | Manipulação de Bits | F | `[ ]` |  |
 
-## Médios (65)
+## Médios (64)
 
 | # | Exercício | Assunto | Nível | Status | Data |
 |---|---|---|---|---|---|
-| 25 | [top k frequent elements](arrays_and_hashing/top_k_frequent_elements.py) | Arrays e Hashing | M | `[ ]` |  |
 | 26 | [encode and decode strings](arrays_and_hashing/encode_and_decode_strings.py) | Arrays e Hashing | M* | `[ ]` |  |
 | 27 | [product of array except self](arrays_and_hashing/product_of_array_except_self.py) | Arrays e Hashing | M | `[ ]` |  |
 | 28 | [valid sudoku](arrays_and_hashing/valid_sudoku.py) | Arrays e Hashing | M | `[ ]` |  |
